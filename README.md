@@ -39,13 +39,13 @@ Docker containers, and should **not** be used to overwrite or upgrade an existin
 **1. Install Media Vision API** — this repository:
 
 ```bash
-bash -c "$(curl -fsSL https://github.com/zemerdon/media-vision-api-native/releases/latest/download/bootstrap-native.sh)"
+bash -c "$(curl -fsSL https://github.com/zemerdon/media-vision-api-native/releases/latest/download/mvapi.sh)"
 ```
 
 **2. Install Media Vision Core** — the separate Series/Movies application:
 
 ```bash
-bash -c "$(curl -fsSL https://github.com/zemerdon/media-vision-native/releases/latest/download/bootstrap-native.sh)"
+bash -c "$(curl -fsSL https://github.com/zemerdon/media-vision-native/releases/latest/download/media-vision.sh)"
 ```
 
 Installing **API first** makes it convenient to connect a fresh Core afterwards, but the products
@@ -141,7 +141,7 @@ real media library or changes existing Sonarr, Radarr or Prowlarr installations.
 The [latest Stable API release](https://github.com/zemerdon/media-vision-api-native/releases/latest)
 includes:
 
-- `bootstrap-native.sh` — permanent, new-install Proxmox entry point.
+- `mvapi.sh` — permanent, new-install Proxmox entry point.
 - `media-vision-api-<version>-linux-x64.tar.gz` — self-contained native API software.
 - `media-vision-api-native-proxmox-<version>.tar.gz` — versioned Proxmox installer.
 - `release-manifest.json` — identity, channel, versioned download URLs, sizes, source SHA and
